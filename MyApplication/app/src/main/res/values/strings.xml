@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">CurrencyConverter</string>
+
+    <string-array name="currencies">
+        <item>USD</item>
+        <item>VND</item>
+        <item>JPY</item>
+        <item>EUR</item>
+        <item>GBP</item>
+        <item>AUD</item>
+        <item>CAD</item>
+        <item>CHF</item>
+        <item>CNY</item>
+        <item>KRW</item>
+    </string-array>
+</resources>
